@@ -1,0 +1,225 @@
+@media (max-width:768px){
+    #heading{
+        display:none
+    }
+    #nav{
+        padding: 10px 0 !important;
+        background-color: #fff;
+        box-shadow: rgba(0, 0, 0, 0.25) 0px 25px 50px -12px;
+        
+    }
+
+    .offcanvas-body .dropdown-link{
+        background-color:transparent;
+        width: 100%;
+        margin-bottom: 3px;
+        color: #000;
+        display: flex;
+        justify-content: space-between;
+        border: none;
+    }
+
+    .offcanvas-body .nav-item{
+        border-bottom: 1px solid #cccccc;
+
+}
+
+    .offcanvas-body .dropdown_menu_last{
+        padding: 0 20px;
+    }
+
+    .offcanvas-body .dropdown-menu.show{
+        width: 100%;
+        border-radius: 0;
+        padding: 0;
+
+    }
+
+    .offcanvas-body .dropdown-menu.show li{
+        
+        padding: 5px;
+        background-color: #00b20682;
+        border: none;
+        
+    }
+
+    .offcanvas-body .dropdown-menu.show li a{
+        color: #fff;
+    }
+
+    .offcanvas-body .dropdown-toggle::after{
+         display: none;
+}
+
+}
+
+ /* ==========  MOBILE FOOTER START ========== */
+
+#mobile_footer {
+    z-index: 2;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    border-radius: 19px 19px 0 0;
+    background: #e0e0e0;
+    box-shadow: 22px 22px 70px #bebebe,
+                -22px -22px 70px #ffffff;
+    padding: 8px 0;
+}
+
+#mobile_footer .footer_box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+#mobile_footer .footer_box span {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+
+#mobile_footer .footer_box iconify-icon {
+    color: #00B207;
+    font-size: 26px;  
+    margin-bottom: 3px;
+}
+
+
+#mobile_footer .footer_box p {
+    color:#000;
+    font-size: 12px;
+    margin: 0;
+    line-height: 1.2;
+    text-align: center;
+}
+
+
+ /* ==========  MOBILE FOOTER END ========== */
+
+ /* ==========  MOBILE SEARCH START ========== */
+
+ #mobile_search{
+    backdrop-filter: blur(8px);
+    height: auto;
+    position: absolute;
+    top: 0;
+    width: 100%;
+    z-index: 22;
+    visibility: hidden;
+    opacity: 0;
+}
+
+#mobile_search.mobile_search_active{
+    opacity: 1;
+    visibility: visible;
+}
+
+ #mobile_search form{
+    position: relative;
+ } 
+
+ #mobile_search form input{
+    border: none;
+    border-bottom: 2px solid #00B207;
+    padding-bottom: 10px;
+    width: 100%;
+    background: transparent;
+    margin-top: 15%;
+ }
+
+#mobile_search form input::placeholder{
+    color: #00B207;
+    font-size: 18px;
+ }
+
+#mobile_search form input:focus{
+    outline: none;
+
+ }
+
+ #mobile_search form button{
+    position: absolute;
+    right: 0;
+    top: 50%;
+    background: transparent;
+    border: none;
+    line-height: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #00B207;
+    display: block;
+ }
+
+ #mobile_search form .close {
+   background-color: #00B207;
+   color: #fff;
+    width: 40px;
+    border-radius: 50%;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    right:50%;
+    transform: translate(50%);
+    top: 0;
+    cursor: pointer;
+ }
+
+ #mobile_search .card_box{
+    border-radius: 5px;
+    box-sizing: border-box;
+   
+ }
+
+  #mobile_search .card_box .details{
+    padding: 0 10px;
+
+
+  }
+ #mobile_search .card_box h4{
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 150%;
+    color: var(--gren-gray-scale-700);
+ }
+ /* ==========  MOBILE SEARCH  END ========== */
+
+  /* ==========  BANNER START  ========== */
+ @media (max-width: 767px) {
+  #banner .offer {
+    display: none;
+  }
+  #banner h4 {
+    font-size: 40px;
+  }
+    #banner p {
+        font-size: 16px;
+    }
+  #banner{
+    text-align: center;
+  }
+
+  .slick-dots{
+    margin-top: 25px;
+    padding: 0;
+  }
+
+  #container .parent-sliders span{
+ overflow: visible;
+  }
+}
+
+ /* ==========  BANNER END ========== */
+
+
+
+
+
